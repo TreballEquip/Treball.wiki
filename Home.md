@@ -15,5 +15,6 @@ El videojoc es basa en una vista de perfil 2D.  L'objectiu del jugador és fer q
 ## PoweUps
 ### BoxAmmo
 Caixa de munició que quan colisiona amb el cohet recupera 1 de munició.
+
 ![image](https://github.com/TreballEquip/Treball/assets/125288094/2a0adc86-eae9-48de-b266-c5c6bdaac1da)
 
